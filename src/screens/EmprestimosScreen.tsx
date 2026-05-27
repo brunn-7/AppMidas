@@ -14,6 +14,7 @@ import { LinearGradient } from 'expo-linear-gradient';
 import { Colors, FontSize, Radius, Shadow, Spacing } from '../styles/theme';
 import { emprestimosService } from '../api/services';
 import type { Emprestimo } from '../types';
+import { ButtonEmprestimos } from '../Components/Buttons/ButtonEmprestimos';
 
 const formatBRL = (v?: number) =>
   (v ?? 0).toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
